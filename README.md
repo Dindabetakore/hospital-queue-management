@@ -1,6 +1,6 @@
 # 🏥 Sistem Antrian Rumah Sakit
 
-Sistem antrian digital untuk rumah sakit berbasis PHP dengan fitur real-time monitoring.
+Sistem antrian digital untuk rumah sakit dengan fitur real-time monitoring.
 
 ## 📋 Fitur
 
